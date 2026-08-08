@@ -1,0 +1,1 @@
+This repository is intended to collect resources and exercises to learn otpimization
